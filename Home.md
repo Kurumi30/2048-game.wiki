@@ -1,0 +1,1 @@
+https://2048-game-kurumi30.vercel.app/
